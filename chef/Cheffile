@@ -1,15 +1,17 @@
 #!/usr/bin/env ruby
 #^syntax detection
 
-site 'http://community.opscode.com/api/v1'
 
-cookbook 'apt'
-cookbook 'git'
-cookbook 'sqlite'
-cookbook 'mysql'
-cookbook 'memcached'
-cookbook 'postgresql'
-cookbook 'nodejs'
-cookbook 'database'
-cookbook 'rbenv', :git => 'git://github.com/fnichol/chef-rbenv.git', :ref => 'v0.7.2'
-cookbook 'ruby_build'
+# Use Supermarket for latest cookbooks
+site 'https://supermarket.chef.io/api/v1'
+
+cookbook 'apt', '~> 8.0'
+cookbook 'git', '~> 12.0'
+cookbook 'sqlite', '~> 2.0'
+cookbook 'mysql', '~> 10.0'
+cookbook 'memcached', '~> 7.0'
+cookbook 'postgresql', '~> 8.0'
+cookbook 'nodejs', '~> 7.0'
+cookbook 'database', '~> 7.0'
+cookbook 'rbenv', :git => 'https://github.com/sous-chefs/rbenv.git', :ref => 'v4.2.0'
+cookbook 'ruby_build', '~> 3.0'

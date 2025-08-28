@@ -16,25 +16,25 @@ Vagrant::Config.run do |config|
 
     chef.add_role "rails-development"
     chef.json = {
-        :mysql => {
-          :server_root_password   => '',
-          :server_debian_password => '',
-          :server_repl_password   => ''
-        },
-        "postgresql" => {
-          "password" => {
-            "postgres" => ""
-          }
-        },
-        "rbenv" => {
-          "global"  => "2.0.0-p0",
-          "rubies" => [ "2.0.0-p0" ],
-          "gems" => {
-            "2.0.0-p0" => [
-              { 'name' => 'bundler' }
-            ]
-          }
+      :mysql => {
+        :server_root_password   => '',
+        :server_debian_password => '',
+        :server_repl_password   => ''
+      },
+      "postgresql" => {
+        "password" => {
+          "postgres" => ""
+        }
+      },
+      "rbenv" => {
+        "global"  => "3.3.0",
+        "rubies" => [ "3.3.0" ],
+        "gems" => {
+          "3.3.0" => [
+            { 'name' => 'bundler' }
+          ]
         }
       }
+    }
   end
 end
